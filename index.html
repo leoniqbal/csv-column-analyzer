@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSV Column Analyzer</title>
+<style>
+body{font-family:Arial;background:#eff6ff;padding:25px}
+main{max-width:650px;margin:auto;background:white;padding:25px;border-radius:12px}
+textarea,button{width:100%;padding:12px;margin:10px 0;box-sizing:border-box}
+textarea{height:150px}
+button{background:#1d4ed8;color:white;border:0;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin-top:15px}
+td,th{border:1px solid #ddd;padding:9px;text-align:left}
+</style>
+</head>
+<body>
+<main>
+<h1>CSV Column Analyzer</h1>
+<p>Paste comma-separated data below.</p>
+<textarea id="csv" placeholder="Name,Age,City
+Alex,24,London
+Sara,28,Paris"></textarea>
+<button id="analyze">Analyze CSV</button>
+<p id="summary"></p>
+<table>
+<thead id="head"></thead>
+<tbody id="body"></tbody>
+</table>
+</main>
+<script>
+const csv=document.getElementById("csv");
+const summary=document.getElementById("summary");
+const head=document.getElementById("head");
+const body=document.getElementById("body");
+
+document.getElementById("analyze").onclick=()=>{
+const lines=csv.value.trim().split(/\r?\n/);
+if(!csv.value.trim()||lines.length<2){
+summary.textContent="Enter a header and at least one data row.";
+return;
+}
+const rows=lines.map(line=>line.split(",").map(x=>x.trim()));
+const columns=rows[0].length;
+if(rows.some(row=>row.length!==columns)){
+summary.textContent="All rows must have the same number of columns.";
+head.innerHTML="";
+body.innerHTML="";
+return;
+}
+head.innerHTML="";
+body.innerHTML="";
+const tr=document.createElement("tr");
+rows[0].forEach(name=>{
+const th=document.createElement("th");
+th.textContent=name;
+tr.append(th);
+});
+head.append(tr);
+rows.slice(1,6).forEach(row=>{
+const tr=document.createElement("tr");
+row.forEach(value=>{
+const td=document.createElement("td");
+td.textContent=value;
+tr.append(td);
+});
+body.append(tr);
+});
+summary.textContent=
+"Data rows: "+(rows.length-1)+
+" | Columns: "+columns+
+" | Preview: "+Math.min(5,rows.length-1)+" rows";
+};
+</script>
+</main>
+</body>
+</html>
