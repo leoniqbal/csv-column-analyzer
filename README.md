@@ -1,1 +1,12 @@
-# csv-column-analyzer
+# CSV Column Analyzer
+
+A simple tool for analyzing CSV columns.
+
+## Features
+- Read CSV data
+- Identify columns
+- Count column values
+- Display basic statistics
+
+## Purpose
+To make basic CSV data analysis easier.
