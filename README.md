@@ -10,3 +10,5 @@ A simple tool for analyzing CSV columns.
 
 ## Purpose
 To make basic CSV data analysis easier.
+## Usage
+Provide CSV data to inspect its columns and review basic information.
