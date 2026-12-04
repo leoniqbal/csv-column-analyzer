@@ -12,3 +12,5 @@ A simple tool for analyzing CSV columns.
 To make basic CSV data analysis easier.
 ## Usage
 Provide CSV data to inspect its columns and review basic information.
+## Example
+Analyze a CSV file containing product names and prices.
