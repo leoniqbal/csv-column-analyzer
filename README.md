@@ -14,3 +14,5 @@ To make basic CSV data analysis easier.
 Provide CSV data to inspect its columns and review basic information.
 ## Example
 Analyze a CSV file containing product names and prices.
+## Project Goals
+Simplify basic CSV data exploration and analysis.
