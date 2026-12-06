@@ -16,3 +16,6 @@ Provide CSV data to inspect its columns and review basic information.
 Analyze a CSV file containing product names and prices.
 ## Project Goals
 Simplify basic CSV data exploration and analysis.
+## Key Benefits
+- Convenient CSV inspection
+- Better data understanding
