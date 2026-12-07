@@ -19,3 +19,5 @@ Simplify basic CSV data exploration and analysis.
 ## Key Benefits
 - Convenient CSV inspection
 - Better data understanding
+## Future Improvements
+- Add missing value detection.
