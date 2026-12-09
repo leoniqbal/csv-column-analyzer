@@ -21,3 +21,5 @@ Simplify basic CSV data exploration and analysis.
 - Better data understanding
 ## Future Improvements
 - Add missing value detection.
+## Usage Tips
+Check CSV column headers before analyzing data.
