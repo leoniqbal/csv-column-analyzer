@@ -23,3 +23,5 @@ Simplify basic CSV data exploration and analysis.
 - Add missing value detection.
 ## Usage Tips
 Check CSV column headers before analyzing data.
+## Testing Checklist
+- [ ] Check column analysis using a sample CSV file.
